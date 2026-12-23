@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PCO 연습장</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="top-in">
+  <h1>PCO 연습장</h1>
+  <nav class="tabs" role="tablist" aria-label="화면">
+    <button role="tab" id="tab-practice" aria-controls="practice" data-tab="practice">연습</button>
+    <button role="tab" id="tab-cases" aria-controls="cases" data-tab="cases">모든 경우 보기</button>
+    <button role="tab" id="tab-stack" aria-controls="stack" data-tab="stack">쌓기 연습</button>
+  </nav>
+  <button class="nav-link" data-settings>설정</button>
+</div></header>
+
+<main>
+  <section id="practice" role="tabpanel" aria-labelledby="tab-practice"></section>
+  <section id="cases" role="tabpanel" aria-labelledby="tab-cases" hidden></section>
+  <section id="stack" role="tabpanel" aria-labelledby="tab-stack" hidden></section>
+</main>
+
+<dialog id="answer" aria-labelledby="answer-title">
+  <div class="dialog-head">
+    <h2 id="answer-title">정답</h2>
+    <button class="btn" data-close>닫기</button>
+  </div>
+  <div class="dialog-body" id="answer-body"></div>
+</dialog>
+<dialog id="settings" aria-labelledby="settings-title">
+  <h2 id="settings-title" class="sr">설정</h2>
+  <div class="set-tabs" id="settings-tabs" role="group" aria-label="설정 종류"></div>
+  <div class="set-body" id="settings-body"></div>
+  <div class="row">
+    <button class="btn" data-close>설정을 저장하고 닫기</button>
+    <button class="btn" id="settings-reset">초기화</button>
+  </div>
+</dialog>
+
+<script src="data/solutions.js"></script>
+<script src="js/engine.js"></script>
+<script src="js/pco.js"></script>
+<script src="js/store.js"></script>
+<script src="js/render.js"></script>
+<script src="js/play.js"></script>
+<script src="js/viewer.js"></script>
+<script src="js/practice.js"></script>
+<script src="js/cases.js"></script>
+<script src="js/stack.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>

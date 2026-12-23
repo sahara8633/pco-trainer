@@ -1,0 +1,10 @@
+{
+  "name": "pco-trainer",
+  "version": "1.0.0",
+  "private": true,
+  "description": "테트리스 PCO(퍼펙트 클리어 오프너) 연습 사이트",
+  "scripts": {
+    "build": "node tools/build.js",
+    "test": "node --test"
+  }
+}
